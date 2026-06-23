@@ -14,12 +14,16 @@ Thumbs.db
 
 # Backend dependencies and runtime
 backend/vendor/
+backend/vendor.zip
+backend/database/*.sqlite
 backend/storage/logs/*
+backend/storage/app/public/documents/
 backend/storage/framework/cache/*
 backend/storage/framework/sessions/*
 backend/storage/framework/testing/*
 backend/storage/framework/views/*
 backend/bootstrap/cache/*.php
+backend/public/storage/documents/
 
 # Frontend dependencies and build
 frontend/node_modules/
