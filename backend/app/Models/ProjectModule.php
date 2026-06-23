@@ -1,0 +1,1 @@
+<?php namespace App\Models; use Illuminate\Database\Eloquent\Model; class ProjectModule extends Model{protected $fillable=['project_id','name','description','sort_order']; public function subModules(){return $this->hasMany(SubModule::class);} }
